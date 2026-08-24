@@ -35,7 +35,15 @@ export function RegisterPage() {
   return (
     <div className="auth-page">
       <section className="auth-intro">
-        <div className="auth-logo">StudIFF</div>
+        <div className="auth-logo">
+          <img
+            src="/logo-iff.png"
+            alt="Instituto Federal Fluminense"
+            className="auth-logo-image"
+          />
+
+          <span className="auth-brand-name">StudIFF</span>
+        </div>
         <div>
           <span className="eyebrow">Conta de aluno</span>
           <h1>Seu ponto de entrada para as monitorias.</h1>

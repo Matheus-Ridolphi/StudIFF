@@ -62,9 +62,11 @@ export function AppLayout() {
         <div className="brand">
           <img
             src="/logo-iff.png"
-            alt="Instituto Federal Fluminense - Campus Campos Centro"
+            alt="Instituto Federal Fluminense"
             className="brand-logo"
           />
+
+          <span className="brand-name">StudIFF</span>
         </div>
 
         <nav className="sidebar-nav">
