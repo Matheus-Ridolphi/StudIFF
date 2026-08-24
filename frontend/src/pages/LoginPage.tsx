@@ -28,7 +28,13 @@ export function LoginPage() {
   return (
     <div className="auth-page">
       <section className="auth-intro">
-        <div className="auth-logo">StudIFF</div>
+        <div className="auth-logo">
+          <img
+            src="/logo-iff.png"
+            alt="Instituto Federal Fluminense - Campus Campos Centro"
+            className="auth-logo-image"
+          />
+        </div>
         <div>
           <span className="eyebrow">Monitoria acadêmica</span>
           <h1>Encontre ajuda para estudar no momento certo.</h1>
